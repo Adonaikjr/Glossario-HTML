@@ -1,35 +1,447 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rei da Batata — batata recheada artesanal, feita na hora, com recheio até a borda. Peça agora e receba quentinha em até 30 minutos.">
+  <meta property="og:title" content="Rei da Batata — Batata Recheada Artesanal">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <title>Glossario</title>
+  <title>Rei da Batata — Batata Recheada Artesanal</title>
 </head>
 <body>
-  <h1>Glossario</h1>
 
-  <dl>
-    <dt><h3>HEADER</h3> </dt>
-    <dd>TAG "header" para cabeçalho</dd>
-  </dl>
-  
-  <dl>
-    <dt><h3>NAV</h3></dt>
-    <dd>TAG "nav" para navegação do site</dd>
-  </dl>
+  <div id="progress-bar"></div>
 
-  
-    <dt>
-      <dl><h3>ARTICLE</h3></dl>
-      <dd>TAG "article" para postagens </dd>
-    </dt>
+  <nav id="navbar">
+    <div class="container">
+      <a href="#hero" class="logo">🥔 Rei da Batata</a>
+      <ul class="nav-links">
+        <li><a href="#menu">Cardápio</a></li>
+        <li><a href="#social-proof">Avaliações</a></li>
+        <li><a href="#pricing">Combos</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+      </ul>
+      <a href="#cta-final" class="btn btn-primary btn-nav">Peço no WhatsApp</a>
+    </div>
+  </nav>
 
-  <dl>
-    <dt><h3>FOOTER</h3></dt>
-    <dd>TAG "footer" para Rodapé</dd>
-  </dl>
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-text">
+        <span class="eyebrow">🔥 Feita na hora, todo santo dia</span>
+        <h1 class="hero-title">A batata recheada que vai virar sua <span class="highlight">próxima obsessão</span></h1>
+        <p class="hero-sub">Batata assada na perfeição, recheio generoso até a borda e entrega quentinha em até 30 minutos. Peça agora e descubra por que todo mundo em Balneário tá viciado.</p>
+        <div class="hero-cta-row">
+          <a href="#cta-final" class="btn btn-primary">Quero a minha batata 🥔</a>
+          <span class="hero-note">✅ Entrega em até 30 min · Pix, cartão ou dinheiro</span>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12.400+</strong><span>batatas entregues</span></div>
+          <div><strong>4.9★</strong><span>média de avaliação</span></div>
+          <div><strong>28 min</strong><span>tempo médio de entrega</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="potato-plate">
+          <svg viewBox="0 0 300 300" width="80%" height="80%">
+            <ellipse cx="150" cy="180" rx="110" ry="80" fill="#e8b976"/>
+            <ellipse cx="150" cy="170" rx="105" ry="72" fill="#f0c98a"/>
+            <path d="M60 155 C100 120, 200 120, 240 155 C230 130, 190 100, 150 100 C110 100, 70 130, 60 155Z" fill="#f4b942"/>
+            <ellipse cx="105" cy="150" rx="10" ry="6" fill="#fff7e6" opacity="0.7"/>
+            <ellipse cx="180" cy="145" rx="8" ry="5" fill="#fff7e6" opacity="0.6"/>
+            <ellipse cx="150" cy="200" rx="6" ry="4" fill="#c94a1e" opacity="0.5"/>
+            <ellipse cx="120" cy="205" rx="5" ry="3" fill="#c94a1e" opacity="0.5"/>
+            <ellipse cx="175" cy="200" rx="5" ry="3" fill="#6b8f47" opacity="0.7"/>
+          </svg>
+          <div class="steam" style="height:60px; left:38%; top:8%;"></div>
+          <div class="steam" style="height:80px; left:50%; top:0%;"></div>
+          <div class="steam" style="height:60px; left:62%; top:10%;"></div>
+        </div>
+        <div class="badge-float">-15%<br>hoje</div>
+      </div>
+    </div>
+  </section>
 
+  <!-- PROBLEM -->
+  <section id="problem">
+    <div class="container">
+      <span class="eyebrow">O problema</span>
+      <h2>Cansado de fast food sem graça e porção que não enche?</h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="icon">😑</div>
+          <h4>Comida repetida</h4>
+          <p>Hambúrguer, pizza, hambúrguer, pizza... o delivery da sua cidade virou sempre a mesma coisa.</p>
+        </div>
+        <div class="problem-card">
+          <div class="icon">🥶</div>
+          <h4>Chega fria e murcha</h4>
+          <p>Você paga caro na entrega e a comida chega esfriando na embalagem errada, sem gosto de nada.</p>
+        </div>
+        <div class="problem-card">
+          <div class="icon">💸</div>
+          <h4>Porção mixuruca</h4>
+          <p>Prato bonito na foto, mas na hora de comer parece feito para boneca. E ainda cobram caro por isso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section id="solution">
+    <div class="container">
+      <span class="eyebrow">A solução</span>
+      <h2>Batata gigante, assada na hora, recheada até a borda e embalada pra chegar quentinha</h2>
+      <p class="sub">O Rei da Batata nasceu pra resolver isso: uma refeição completa, prática e cheia de sabor, com recheios de verdade e porção que realmente satisfaz. Sem enrolação, sem porção mixuruca.</p>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits">
+    <div class="container">
+      <div class="section-head">
+        <h2>Por que o Rei da Batata é diferente</h2>
+        <p>Seis motivos pra virar cliente fiel já no primeiro pedido</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="card">
+          <div class="icon">🧀</div>
+          <h4>Recheio até a borda</h4>
+          <p>Sem economizar: cada batata leva o dobro do recheio que você vê nos concorrentes.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔥</div>
+          <h4>Feita na hora</h4>
+          <p>Só assamos quando seu pedido cai no sistema. Zero microondas, zero reaquecido.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🚀</div>
+          <h4>Entrega em até 30 min</h4>
+          <p>Embalagem térmica própria pra chegar quentinha, sem murchar e sem vazar.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🥩</div>
+          <h4>8 sabores incríveis</h4>
+          <p>De carne louca a vegetariana especial, tem recheio pra todo mundo da mesa.</p>
+        </div>
+        <div class="card">
+          <div class="icon">✅</div>
+          <h4>Ingredientes selecionados</h4>
+          <p>Sem gordura trans, tudo fresquinho e comprado no mesmo dia.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💰</div>
+          <h4>Preço que cabe no bolso</h4>
+          <p>Porção que realmente enche por um preço justo — sem pegadinha no final.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-head">
+        <h2>Escolha o seu recheio</h2>
+        <p>Todas as batatas acompanham manteiga da casa e vêm em porção individual generosa</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <span class="tag">Mais pedida</span>
+          <h4>Clássica Carne Louca</h4>
+          <p>Carne desfiada temperada, cheddar cremoso e cebola crispy.</p>
+          <div class="price">R$ 24,90</div>
+        </div>
+        <div class="menu-item">
+          <h4>Frango com Catupiry</h4>
+          <p>Frango desfiado ao molho especial coberto de catupiry original.</p>
+          <div class="price">R$ 23,90</div>
+        </div>
+        <div class="menu-item">
+          <span class="tag">Favorita</span>
+          <h4>Costela Desfiada</h4>
+          <p>Costela cozida por 8h, barbecue da casa e cheddar gratinado.</p>
+          <div class="price">R$ 27,90</div>
+        </div>
+        <div class="menu-item">
+          <h4>Vegetariana Especial</h4>
+          <p>Cogumelos salteados, milho, ervilha, queijo e ervas frescas.</p>
+          <div class="price">R$ 21,90</div>
+        </div>
+        <div class="menu-item">
+          <h4>Bacon Explosion</h4>
+          <p>Bacon crocante em dobro, cheddar e maionese defumada.</p>
+          <div class="price">R$ 25,90</div>
+        </div>
+        <div class="menu-item">
+          <span class="tag">Pra dividir</span>
+          <h4>A Completa</h4>
+          <p>Um pouco de cada recheio numa batata só. Pra quem não abre mão de nada.</p>
+          <div class="price">R$ 32,90</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section id="social-proof">
+    <div class="container">
+      <div class="section-head">
+        <h2>Quem prova, vira cliente fixo</h2>
+        <p>Avaliações reais de quem já pediu essa semana</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong>12.400+</strong><span>batatas vendidas</span></div>
+        <div class="stat"><strong>4.9/5</strong><span>nota média</span></div>
+        <div class="stat"><strong>96%</strong><span>pedem de novo</span></div>
+        <div class="stat"><strong>28 min</strong><span>entrega média</span></div>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Pedi achando que ia ser uma batatinha qualquer e chegou um prato cheio, quentinho, com recheio até embaixo. Virei cliente fixa."</p>
+          <div class="testimonial-author">
+            <div class="avatar">MS</div>
+            <div><strong>Marina Souza</strong><span>Pediu a Costela Desfiada</span></div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Peço pro escritório toda sexta. Chega rápido, todo mundo elogia e o preço vale muito a porção que vem."</p>
+          <div class="testimonial-author">
+            <div class="avatar">CE</div>
+            <div><strong>Carlos Eduardo</strong><span>Pediu a Bacon Explosion</span></div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Sou vegetariana e finalmente achei uma opção de delivery que não é só salada sem graça. A Vegetariana Especial é sensacional."</p>
+          <div class="testimonial-author">
+            <div class="avatar">JR</div>
+            <div><strong>Juliana Ramos</strong><span>Pediu a Vegetariana Especial</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <h2>Combos pra qualquer fome</h2>
+        <p>Escolha o combo ideal e economize pedindo mais de uma batata</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h4>Solo</h4>
+          <div class="amount">R$ 29,90</div>
+          <ul>
+            <li>1 batata recheada à escolha</li>
+            <li>1 refrigerante lata</li>
+            <li>Manteiga da casa inclusa</li>
+          </ul>
+          <a href="#cta-final" class="btn btn-outline">Escolher Solo</a>
+        </div>
+        <div class="price-card featured">
+          <span class="badge-pop">Mais popular</span>
+          <h4>Família</h4>
+          <div class="amount">R$ 99,90</div>
+          <ul>
+            <li>4 batatas recheadas à escolha</li>
+            <li>4 refrigerantes lata</li>
+            <li>2 sobremesas da casa</li>
+            <li>Frete grátis</li>
+          </ul>
+          <a href="#cta-final" class="btn btn-primary">Escolher Família</a>
+        </div>
+        <div class="price-card">
+          <h4>Casal</h4>
+          <div class="amount">R$ 54,90</div>
+          <ul>
+            <li>2 batatas recheadas à escolha</li>
+            <li>2 refrigerantes lata</li>
+            <li>1 sobremesa da casa</li>
+          </ul>
+          <a href="#cta-final" class="btn btn-outline">Escolher Casal</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Perguntas frequentes</h2>
+        <p>Tudo que você precisa saber antes de pedir</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">Qual o tempo real de entrega? <span class="plus">+</span></button>
+          <div class="faq-answer"><p>Em média 28 minutos na região central. Em bairros mais distantes pode levar até 45 minutos, sempre informado antes de confirmar o pedido.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Tem opção vegetariana? <span class="plus">+</span></button>
+          <div class="faq-answer"><p>Sim! A Vegetariana Especial é uma das mais pedidas, com cogumelos, milho, ervilha e queijo. Também dá pra montar sua própria combinação sem carne.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Posso escolher o nível de pimenta? <span class="plus">+</span></button>
+          <div class="faq-answer"><p>Sim, todas as batatas podem ser pedidas sem pimenta, com pimenta leve ou apimentada de verdade. É só avisar na observação do pedido.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Quais as formas de pagamento? <span class="plus">+</span></button>
+          <div class="faq-answer"><p>Aceitamos Pix, cartão de crédito/débito na entrega e dinheiro. O Pix garante 5% de desconto adicional.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Vocês atendem festas e eventos? <span class="plus">+</span></button>
+          <div class="faq-answer"><p>Sim! Fazemos encomendas para festas a partir de 10 unidades, com desconto progressivo. Fale com a gente pelo WhatsApp com 24h de antecedência.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">A batata chega quentinha mesmo? <span class="plus">+</span></button>
+          <div class="faq-answer"><p>Sim, usamos embalagem térmica própria que mantém a temperatura por até 40 minutos após a saída do forno.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section id="guarantee">
+    <div class="container">
+      <div class="guarantee-box">
+        <div class="icon">🛡️</div>
+        <h3>Satisfação garantida ou seu dinheiro de volta</h3>
+        <p>Se a sua batata não chegar quentinha, generosa e saborosa como prometemos, devolvemos 100% do valor pago. Sem perguntas, sem burocracia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta-final">
+    <div class="container">
+      <span class="eyebrow" style="background: rgba(244,185,66,0.18); color: #f4b942;">⏰ Oferta de lançamento</span>
+      <h2>15% OFF no primeiro pedido — só hoje</h2>
+      <p class="sub">Peça agora pelo WhatsApp e garanta o desconto antes que a oferta acabe.</p>
+      <div class="countdown">
+        <div><strong id="cd-hours">23</strong><span>Horas</span></div>
+        <div><strong id="cd-minutes">59</strong><span>Min</span></div>
+        <div><strong id="cd-seconds">59</strong><span>Seg</span></div>
+      </div>
+      <a href="#" class="btn btn-primary" id="cta-final-btn">Quero minha batata com desconto 🥔</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>🥔 Rei da Batata — Batata Recheada Artesanal. Feita com carinho, entregue com pressa.</p>
+    </div>
+  </footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Progress bar
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+      document.getElementById('progress-bar').style.width = scrolled + '%';
+
+      const navbar = document.getElementById('navbar');
+      if (h.scrollTop > 40) navbar.classList.add('scrolled');
+      else navbar.classList.remove('scrolled');
+    });
+
+    // Hero entrance
+    gsap.from('.eyebrow', { opacity: 0, y: 20, duration: 0.7, ease: 'power3.out' });
+    gsap.from('.hero-title', { opacity: 0, y: 30, duration: 0.8, delay: 0.1, ease: 'power3.out' });
+    gsap.from('.hero-sub', { opacity: 0, y: 30, duration: 0.8, delay: 0.25, ease: 'power3.out' });
+    gsap.from('.hero-cta-row', { opacity: 0, y: 30, duration: 0.8, delay: 0.4, ease: 'power3.out' });
+    gsap.from('.hero-stats > div', { opacity: 0, y: 20, duration: 0.6, delay: 0.55, stagger: 0.12, ease: 'power3.out' });
+    gsap.from('.potato-plate', { opacity: 0, scale: 0.7, duration: 1, delay: 0.2, ease: 'back.out(1.5)' });
+    gsap.from('.badge-float', { opacity: 0, scale: 0, duration: 0.6, delay: 0.9, ease: 'back.out(2)' });
+
+    // Steam animation
+    gsap.to('.steam', {
+      y: -20,
+      opacity: 0,
+      duration: 1.8,
+      repeat: -1,
+      stagger: 0.4,
+      ease: 'power1.out',
+      transformOrigin: 'bottom'
+    });
+
+    // CTA pulsante
+    gsap.to('.btn-primary', { scale: 1.03, duration: 0.9, repeat: -1, yoyo: true, ease: 'sine.inOut' });
+
+    // Scroll reveals
+    const revealGroups = [
+      '.problem-card', '.card', '.menu-item', '.testimonial', '.price-card', '.faq-item'
+    ];
+    revealGroups.forEach(sel => {
+      gsap.from(sel, {
+        scrollTrigger: { trigger: sel, start: 'top 85%', toggleActions: 'play none none none' },
+        opacity: 0,
+        y: 40,
+        duration: 0.7,
+        stagger: 0.12,
+        ease: 'power3.out'
+      });
+    });
+
+    ['#problem h2', '#solution h2', '#solution .sub', '.section-head', '.stats-row', '.guarantee-box', '#cta-final h2', '#cta-final .sub'].forEach(sel => {
+      gsap.from(sel, {
+        scrollTrigger: { trigger: sel, start: 'top 85%', toggleActions: 'play none none none' },
+        opacity: 0,
+        y: 30,
+        duration: 0.8,
+        ease: 'power3.out'
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        const isOpen = item.classList.contains('open');
+
+        document.querySelectorAll('.faq-item.open').forEach(openItem => {
+          if (openItem !== item) {
+            openItem.classList.remove('open');
+            openItem.querySelector('.faq-answer').style.maxHeight = null;
+          }
+        });
+
+        if (isOpen) {
+          item.classList.remove('open');
+          answer.style.maxHeight = null;
+        } else {
+          item.classList.add('open');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // Countdown timer (23:59:59 e reinicia)
+    let totalSeconds = 23 * 3600 + 59 * 60 + 59;
+    function updateCountdown() {
+      totalSeconds = totalSeconds > 0 ? totalSeconds - 1 : 23 * 3600 + 59 * 60 + 59;
+      const hrs = Math.floor(totalSeconds / 3600);
+      const mins = Math.floor((totalSeconds % 3600) / 60);
+      const secs = totalSeconds % 60;
+      document.getElementById('cd-hours').textContent = String(hrs).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(secs).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
 </body>
 </html>
